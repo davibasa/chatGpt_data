@@ -1,0 +1,38 @@
+Fees related questions
+==============================
+How much Peter Pandey has paid so far?
+How much is pending for Peter Pandey?
+What is the total pending fees for semester 1?
+
+def get_fees(input):
+    {
+        'student_name': 'Elon musk',
+        'semester': 2,
+        'fees_type': 'pending'
+    }
+    //call database
+    return 4.5
+
+
+
+
+
+
+
+
+
+
+
+GPA/marks related questions
+===============================
+What was Elon musk's GPA in semester 2?
+What was the average GPA for all the students semester 4?
+Minimum GPA in semester 4?
+
+def get_marks(dict: input):
+    input = {
+        'student': "Peter Pandey",
+        'semester': 3
+        'operation': avg
+
+    }
